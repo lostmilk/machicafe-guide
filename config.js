@@ -5,6 +5,6 @@
 // この設定は誰でも読めます。パスワードやトークンは記載しないでください。
 window.EVENT_GUIDE_CONFIG = {
   published: true,
-  publicUrl: "https://condo-prior-leonard-europe.trycloudflare.com",
+  publicUrl: "https://broken-poet-acids-prescribed.trycloudflare.com",
   linkUpdatedAt: "2026-12-03T13:13:41+09:00"
 };
